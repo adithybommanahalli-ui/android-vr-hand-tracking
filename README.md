@@ -26,3 +26,15 @@ Once the project is set up and all the assets are installed, the application can
 ## Deep dive
 
 The extended description of the process I went through while designing this as well as all the testing and final results can be found in the full text of my Bachelor thesis - [Hand Tracking For Mobile Virtual Reality](./HandTrackingForMobileVR.pdf).
+
+---
+
+## About this fork
+
+This repository is a fork of [AlexFSmirnov/android-vr-hand-tracking](https://github.com/AlexFSmirnov/android-vr-hand-tracking).
+
+For the implementation, open the [Unity assets](Assets/) alongside [the project settings](ProjectSettings/). The [hand-tracking thesis](HandTrackingForMobileVR.pdf) explains the experiments and results behind the demo.
+
+## Author of the fork notes
+
+Aditya Basavaraj
